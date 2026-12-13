@@ -2,7 +2,7 @@
 
 import os
 
-# Specific, absurd, and short enough to land in two seconds.
+# Specific, absurd, deadpan — and short enough to land in two seconds.
 LINE = (
     "Sorry, my cat sat on my keys at 8:40, made eye contact, "
     "and opened negotiations."
